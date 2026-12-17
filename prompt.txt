@@ -1,0 +1,19 @@
+Chosen concept (from 10 diverged across pose/expression, prop gag, and
+role-twist families; plain ringing clock beside cat, plain trumpet/
+megaphone, and scattered failed tools discarded as template/clutter):
+the giant sleepy orange cat uses the alarm clock as its pillow —
+hugging it fast asleep while the trapped clock screams in panic.
+The twist keeps the frantic-effort vs blissful-sleep gag readable in
+under two seconds at thumbnail size with two big central subjects.
+
+Exact generation prompt (media.image_gen, size 1024x1024):
+
+Square 1024x1024 funny cartoon illustration, one single visual joke, big subjects filling the center of the frame, clean uncluttered composition, simple solid teal-blue background with a soft round rug, strong contrast, bold readable silhouettes, polished 3D Pixar-style render.
+
+The joke: a giant chubby orange tabby cat is fast asleep and using a classic twin-bell alarm clock as its pillow. The huge orange cat curls around the clock, its enormous sleepy head resting heavily on top of the clock, eyes tightly shut, blissful peaceful smile, one big paw hugging the clock, a small sleep bubble at its nose, completely unbothered and deeply asleep.
+
+The alarm clock is an original anthropomorphic character trapped underneath the cat's head: round cream clock face clearly visible facing the viewer with simple clock hands only, shiny red metal rim, two brass bells on top vibrating with motion lines, tiny arms pushing desperately up against the cat's squished cheek, tiny legs kicking in the air, bulging panicked eyes and a wide-open screaming mouth on the clock face, sweating, straining with its whole body, hopelessly trying to wake the cat and failing.
+
+Exaggerated expressive poses: frantic panicked clock versus blissfully sleeping cat. The clock must be instantly recognizable as a twin-bell alarm clock even under the cat's head.
+
+No text, no letters, no numbers, no numerals on the clock face, no logo, no watermark, no captions, no speech bubbles, no other characters, no clutter.
